@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 30px;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+}
+
+.cart-item {
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.plus, .minus {
+    background-color: #2563eb;
+    color: white;
+}
+
+.delete {
+    background-color: #ef4444;
+    color: white;
+}
+
+.like {
+    font-size: 25px;
+    background: none;
+    color: gray;
+}
+
+.like.liked {
+    color: red;
+}
+
+.quantity {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: right;
+}
